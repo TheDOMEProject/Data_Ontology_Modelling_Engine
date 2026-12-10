@@ -31,7 +31,7 @@ In every project space: the repository, issues and pull requests, discussions, c
 
 ## If something goes wrong
 
-If you experience or see behaviour that breaks this code, tell us at **[conduct contact email, to be added]**. Reports are handled by at least two maintainers, kept confidential, and never held against the person who reports in good faith. If the report is about a maintainer, say so and it will go to others.
+If you experience or see behaviour that breaks this code, tell us at **projectdome2026@gmail.com**. Reports are handled by at least two maintainers, kept confidential, and never held against the person who reports in good faith. If the report is about a maintainer, say so and it will go to others.
 
 Maintainers may respond by talking to the person, asking them to stop, removing comments, or, for serious or repeated problems, temporarily or permanently removing them from project spaces. We will explain our decision to the people involved.
 
